@@ -1,0 +1,4 @@
+Model,CV ROC-AUC,CV F1
+Logistic Regression,0.8455,0.5893
+Random Forest,0.8269,0.5982
+Dummy Classifier,0.5,0.0
