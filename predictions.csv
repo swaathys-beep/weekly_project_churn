@@ -1,0 +1,11 @@
+Churn_Probability,Churn_Prediction,Churn_Label
+0.265,0,No
+0.02,0,No
+0.925,1,Yes
+0.02,0,No
+0.915,1,Yes
+1.0,1,Yes
+0.575,1,Yes
+0.215,0,No
+0.96,1,Yes
+0.05,0,No
